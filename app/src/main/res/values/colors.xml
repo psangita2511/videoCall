@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Brand -->
+    <color name="primary">#6C63FF</color>
+    <color name="primary_dark">#4B44CC</color>
+    <color name="primary_light">#9D97FF</color>
+    <color name="secondary">#FF6584</color>
+    <color name="accent">#43D4B7</color>
+
+    <!-- Backgrounds -->
+    <color name="bg_dark">#0F0E2A</color>
+    <color name="bg_card">#1A1940</color>
+    <color name="bg_surface">#22204E</color>
+    <color name="bg_splash_start">#0F0E2A</color>
+    <color name="bg_splash_end">#6C63FF</color>
+
+    <!-- Text -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0AECF</color>
+    <color name="text_hint">#6B699A</color>
+
+    <!-- Call Controls -->
+    <color name="btn_end_call">#FF4757</color>
+    <color name="btn_mute">#2C2B5E</color>
+    <color name="btn_mute_active">#FF4757</color>
+    <color name="btn_video">#2C2B5E</color>
+    <color name="btn_video_off">#FF4757</color>
+    <color name="btn_speaker">#2C2B5E</color>
+    <color name="btn_flip">#2C2B5E</color>
+
+    <!-- Status -->
+    <color name="green_online">#43D4B7</color>
+    <color name="yellow_ring">#FFD700</color>
+
+    <!-- Agora brand -->
+    <color name="agora_purple">#6C63FF</color>
+    <!-- Jitsi brand -->
+    <color name="jitsi_blue">#1CA0E8</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+    <color name="overlay_dark">#99000000</color>
+    <color name="divider">#2C2B5E</color>
+</resources>

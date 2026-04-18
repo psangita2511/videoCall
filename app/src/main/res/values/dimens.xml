@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="card_radius">20dp</dimen>
+    <dimen name="fab_size">64dp</dimen>
+    <dimen name="control_size">56dp</dimen>
+    <dimen name="icon_size">24dp</dimen>
+</resources>

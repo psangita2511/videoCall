@@ -1,0 +1,7 @@
+-keep class io.agora.** { *; }
+-keep class org.jitsi.** { *; }
+-keep class org.webrtc.** { *; }
+-keep class com.mahant.videocall.** { *; }
+-keepattributes *Annotation*
+-dontwarn org.jitsi.**
+-dontwarn io.agora.**
